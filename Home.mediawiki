@@ -20,7 +20,7 @@ Smart AI (Simple DB Scripting) [[smartai-main|reference]]
 SmartScripts (Enhanced Scripting) [[smartscript-main|reference]]
 
 == Help and Support ==
-  
+
 Here you will find additional information as well as hints and tips for ArkCore-NG Maintainance.
 * [[Help:FAQ|FAQ]]
 
@@ -33,7 +33,7 @@ How to add a custom script to your solution
 *[[Help:customscript|C++ Custom Script]]
 
 == Advanced Features ==
-  
+
 *[[db_stored_procedure | How to use MySQL Stored Procedures]]
 
 == External Sites ==
