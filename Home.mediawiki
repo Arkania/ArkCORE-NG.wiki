@@ -11,8 +11,7 @@ Description of the ArkCore-NG `[[db-characters|characters]]` database structure
 
 Description of the ArkCore-NG `[[db-world|world]]` database structure
 
-== Additional Information ==
-  
+== Additional Information == 
 
 Description of ArkCore-NG DBC files [[dbc_main|contents]]
 
@@ -22,7 +21,6 @@ SmartScripts (Enhanced Scripting) [[smartscript-main|reference]]
 
 == Help and Support ==
   
-
 Here you will find additional information as well as hints and tips for ArkCore-NG Maintainance.
 * [[Help:FAQ|FAQ]]
 
@@ -36,11 +34,9 @@ How to add a custom script to your solution
 
 == Advanced Features ==
   
-
 *[[db_stored_procedure | How to use MySQL Stored Procedures]]
 
 == External Sites ==
-  
 
 [http://gpn39f.spdns.de/forum/ ArkCore-NG Forum]
 
