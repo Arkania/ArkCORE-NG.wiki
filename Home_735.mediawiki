@@ -1,15 +1,15 @@
 
 
-== ArkCore-NG Database Structure == 
+== ArkCore-735 Database Structure == 
 
-Database and Table Structures Updated to ArkCore-NG Revision 7.9.23
-Client Patch Supported: 4.3.4
+Database and Table Structures Updated to ArkCore-735 Revision 0.0.00
+Client Patch Supported: 7.3.5
 
-Description of the ArkCore-NG `[[db-auth434|auth]]` database structure
+Description of the ArkCore-NG `[[db auth 735|auth]]` database structure
 
-Description of the ArkCore-NG `[[db-characters434|characters]]` database structure
+Description of the ArkCore-NG `[[db characters 735|characters]]` database structure
 
-Description of the ArkCore-NG `[[db-world434|world]]` database structure
+Description of the ArkCore-NG `[[db world 735|world]]` database structure
 
 == Additional Information == 
 
