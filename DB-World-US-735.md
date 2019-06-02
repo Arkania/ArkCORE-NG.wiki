@@ -1,4 +1,7 @@
 [[Back to Home|Home-735]]<br>
+[[DB World DE 735|Link to German]]
+[[DB World SP 735|Link to Spain]]
+
 ### Tables in the world database<br>
 
 access_requirement<br>
