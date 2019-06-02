@@ -1,6 +1,6 @@
 [[Back to Home|Home-735]]<br>
-[[DB World DE 735|Link to German]]
-[[DB World SP 735|Link to Spain]]
+[[DB World DE 735|Link to German]]<br>
+[[DB World SP 735|Link to Spain]]<br>
 
 ### Tables in the world database<br>
 
