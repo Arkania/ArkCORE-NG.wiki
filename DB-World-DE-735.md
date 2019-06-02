@@ -1,6 +1,6 @@
 [[Zurück zur Hauptseite|Home-735]]<br>
-[[Back to english home|DB-World-US-735]]<br>
-[[Al lado español|DB-World-SP-735]]<br>
+[[Back to english|DB-World-US-735]]<br>
+[[De vuelta a España|DB-World-SP-735]]<br>
 
 ### Tabellen in der world Datenbank<br>
 
