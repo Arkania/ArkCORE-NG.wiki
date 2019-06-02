@@ -1,6 +1,6 @@
 [[Zurück zur Hauptseite|Home-735]]<br>
 [[Back to english home|DB-World-US-735]]<br>
-[[Zur Spanischen Seite|DB-World-SP-735]]<br>
+[[Al lado español|DB-World-SP-735]]<br>
 
 ### Tabellen in der world Datenbank<br>
 
