@@ -219,6 +219,7 @@ trinity_string<br>
 updates<br>
 updates_include<br>
 vehicle_accessory<br>
+vehicle_seat_addon<br>
 vehicle_template_accessory<br>
 version<br>
 warden_checks<br>
