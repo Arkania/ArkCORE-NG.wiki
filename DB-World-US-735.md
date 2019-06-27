@@ -1,6 +1,7 @@
 [[Back to Home|Home-735]]<br>
 [[Zur deutschen Seite|DB World DE 735]]<br>
 [[Al lado español|DB World SP 735]]<br>
+[[Российской стороне|DB World RU 735]]<br>
 
 ### Tables in the world database<br>
 
