@@ -6,6 +6,8 @@ Stores achievement data that is missing in Achievement.dbc
 ## Structure
 
 
+
+
 ## Description of the fields
 
 ### ID
