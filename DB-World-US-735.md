@@ -6,7 +6,7 @@
 ### Tables in the world database<br>
 
 access_requirement<br>
-achievement_dbc<br>
+[[achievement_dbc|wiki_us_achievement_dbc]]<br>
 achievement_reward<br>
 [[archaeology_artifacts|wiki_us_archaeology_artifacts]]<br>
 archaeology_digsites<br>
