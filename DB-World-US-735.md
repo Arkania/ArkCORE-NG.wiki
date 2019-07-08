@@ -113,7 +113,7 @@ mail_level_reward<br>
 mail_loot_template<br>
 milling_loot_template<br>
 mount_definitions<br>
-npc_spellclick_spells<br>
+[[npc_spellclick_spells|wiki_us_npc_spellclick_spells]]<br>
 npc_text<br>
 npc_trainer<br>
 npc_vendor<br>
