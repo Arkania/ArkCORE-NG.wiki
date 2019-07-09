@@ -15,7 +15,7 @@
 |'''Extra'''
 |'''Comment''''
 |-
-|[[#npc_entry|npc_entry]]
+|[[#npc_entry|npc entry]]
 |int(10)
 |unsigned
 |
@@ -24,7 +24,7 @@
 |
 |reference to creature_template
 |-
-|[[#spell_id|spell_id]]
+|[[spell_id]]
 |int(10)
 |unsigned
 |
@@ -33,7 +33,7 @@
 |
 |spell which should be casted 
 |-
-|[[#cast_flags|cast_flags]]
+|[[cast_flags]]
 |tinyint(3)
 |unsigned
 |
@@ -42,7 +42,7 @@
 |
 |description below
 |-
-|[[#user_type|user_type]]
+|[[user_type]]
 |smallint(3)
 |unsigned
 |
@@ -56,7 +56,7 @@
 <big>'''Description of the fields'''</big>
 
 ====npc_entry====
-Reference to [[creature_template|wiki us creature template.entry]]
+Reference to [[creature_template|wiki us creature template#entry]]
 
 ====spell_id====
 The spell which should be cast.
