@@ -1,0 +1,111 @@
+
+[[Back to world database|DB-World-US-735]]<br> 
+
+<big>'''The `npc_spellclick_spells` table'''</big>
+
+
+<big>'''Structure'''</big>
+{| border="1"
+|'''Field'''
+|'''Type'''
+|'''Attributes'''
+|'''Key'''
+|'''Null'''
+|'''Default'''
+|'''Extra'''
+|'''Comment''''
+|-
+|[[#npc_entry|npc_entry]]
+|int(10)
+|unsigned
+|
+|NO
+|NULL
+|
+|reference to creature_template
+|-
+|[[#spell_id|spell_id]]
+|int(10)
+|unsigned
+|
+|NO
+|NULL
+|
+|spell which should be casted 
+|-
+|[[#cast_flags|cast_flags]]
+|tinyint(3)
+|unsigned
+|
+|NO
+|NULL
+|
+|description below
+|-
+|[[#user_type|user_type]]
+|smallint(3)
+|unsigned
+|
+|NO
+|0
+|
+|relation with summoner: 0-no 1-friendly 2-raid 3-party player can click
+|}
+
+
+<big>'''Description of the fields'''</big>
+
+====npc_entry====
+Reference to [[creature_template|wiki us creature template.entry]]
+
+====spell_id====
+The spell which should be cast.
+
+====cast_flags====
+
+On every spellclick event a player and a creature "participate". The first 2 bit defines who casts the spell on who.
+Lower bit defines caster: 1=clicker; higher bit defines clickee
+
+{| class="wikitable" 
+|- 
+! Caster 
+! Target 
+! cast_flags value 
+|- 
+| Creature 
+| Creature 
+| 0 
+|- 
+| Player 
+| Creature 
+| 1  
+|- 
+| Creature 
+| Player 
+| 2  
+|- 
+| Player 
+| Player 
+| 3 
+|}
+
+====user_type====
+Relation with summoner: defines who is able to use this spellclick.
+
+{| class="wikitable" 
+|- 
+! Value
+! Description
+|- 
+| 0
+| Only self 
+|- 
+| 1 
+| Friendly 
+|- 
+| 2 
+| Raid 
+|- 
+| 3 
+| Party 
+|}
