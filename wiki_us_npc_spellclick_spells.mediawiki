@@ -76,16 +76,16 @@ Lower bit defines caster: 1=clicker; higher bit defines clickee
 | Creature 
 | 0 
 |- 
-| Player 
-| Creature 
+| Clicker
+| Clickee
 | 1  
 |- 
-| Creature 
-| Player 
+| Clickee
+| Clicker
 | 2  
 |- 
-| Player 
-| Player 
+| Clicker
+| Clicker
 | 3 
 |}
 
