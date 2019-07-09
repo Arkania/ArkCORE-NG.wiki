@@ -56,7 +56,7 @@
 <big>'''Description of the fields'''</big>
 
 ====npc_entry====
-Reference to [[creature_template|wiki us creature template#entry]]
+Reference to [[wiki us creature template#entry|creature_template]]
 
 ====spell_id====
 The spell which should be cast.
