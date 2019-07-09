@@ -15,7 +15,7 @@
 |'''Extra'''
 |'''Comment''''
 |-
-|[[npc_entry]]
+|npc_entry
 |int(10)
 |unsigned
 |
@@ -24,7 +24,7 @@
 |
 |reference to creature_template
 |-
-|[[spell_id]]
+|spell_id
 |int(10)
 |unsigned
 |
@@ -33,7 +33,7 @@
 |
 |spell which should be casted 
 |-
-|[[cast_flags]]
+|cast_flags
 |tinyint(3)
 |unsigned
 |
@@ -42,7 +42,7 @@
 |
 |description below
 |-
-|[[user_type]]
+|user_type
 |smallint(3)
 |unsigned
 |
@@ -63,30 +63,67 @@ The spell which should be cast.
 
 ====cast_flags====
 
-On every spellclick event a player and a creature "participate". The first 2 bit defines who casts the spell on who.
-Lower bit defines caster: 1=clicker; higher bit defines clickee
+{| class="wikitable" 
+{-
+| NPC_CLICK_CAST_CASTER_CLICKER
+| 0x01
+| table below
+|- 
+| NPC_CLICK_CAST_TARGET_CLICKER
+| 0x02
+| table below
+|- 
+| NPC_CLICK_CAST_ORIG_CASTER_OWNER
+| 0x04
+| the spellcast becomes added a OriginalCasterGUID 
+|- 
+| NPC_CLICK_CAST_USE_TARGET_POSITION
+| 0x08
+| the spellcast becomes a position as target
+|- 
+| NPC_CLICK_CAST_ONLY_PLAYER_CLICKER
+| 0x10
+| define this line only for used on a player clicker
+|- 
+| NPC_CLICK_CAST_ONLY_VEHICLE_CLICKER
+| 0x20 
+| define this line only for used on a vehicle clicker
+|-
+|}
+
+
+On every spellclick event a player and a creature "participate". The first 2 bit defines who casts the spell on who.<br>
+Lower bit defines caster: 1=clicker; higher bit defines clickee. <br>
+As result does the core something like: clicker->castspell(clickee, spell_id, trigger full, originalCasterGUID)
 
 {| class="wikitable" 
 |- 
 ! Caster 
 ! Target 
 ! cast_flags value 
+! description
 |- 
 | Creature 
 | Creature 
 | 0 
+| used only for spellclick between creatures
 |- 
 | Clicker
 | Clickee
 | 1  
+| clicker->castspell(clickee...
 |- 
 | Clickee
 | Clicker
 | 2  
+| | clickee->castspell(clicker...
 |- 
 | Clicker
 | Clicker
 | 3 
+| | clicker->castspell(clicker...
+|-
+
 |}
 
 ====user_type====
