@@ -1,5 +1,5 @@
 
-[[Back to world database|DB-World-US-735]]<br> 
+[[DB-World-US-735|Back to world database]]<br> 
 
 <big>'''The `npc_spellclick_spells` table'''</big>
 
