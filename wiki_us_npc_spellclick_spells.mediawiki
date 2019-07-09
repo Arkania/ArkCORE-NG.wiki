@@ -15,7 +15,7 @@
 |'''Extra'''
 |'''Comment''''
 |-
-|[[#npc_entry|npc_entry]]
+|[[npc_entry|#npc_entry]]
 |int(10)
 |unsigned
 |
