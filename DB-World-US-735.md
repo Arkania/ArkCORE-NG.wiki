@@ -207,6 +207,7 @@ spell_proc_event<br>
 spell_required<br>
 spell_script_names<br>
 spell_scripts<br>
+[[spell_summon_position|wiki_us_spell_summon_position]]<br>
 spell_target_position<br>
 spell_threat<br>
 spell_totem_model<br>
